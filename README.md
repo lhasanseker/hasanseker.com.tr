@@ -1,4 +1,4 @@
-# Hasan Şeker
+# Hasan Şeker • Kişisel Portföy
 
 [hasanseker.com.tr](https://hasanseker.com.tr/) adresindeki kişisel portföyüm. Sürü Yemlik Paneli ve Sınav Defteri projelerime, GitHub ve LinkedIn profillerime buradan ulaşabilirsiniz.
 
